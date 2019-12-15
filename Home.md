@@ -2,9 +2,9 @@ Welcome to the OOP_Ex1 wiki!
 
 using this project will give you the tools to create, calculate, and draw ComplexFunction.
 
-you may use the Polynom and Monom classes as the building blocks for the ComplexFunction or use another function,
+you may use the Polynom and Monom classes as the building blocks for the ComplexFunction 
 
-as long as it implements properly the function interface.
+or use another function, as long as it implements properly the function interface.
 
 for more information on the specific classes methods and interfaces, see the java doc.
 
