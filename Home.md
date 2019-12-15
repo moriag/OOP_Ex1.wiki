@@ -9,6 +9,7 @@ or use another function, as long as it implements properly the function interfac
 for more information on the specific classes methods and interfaces, see the java doc.
 
 if you need help with that check the link:
+
 https://www.codejava.net/ides/eclipse/how-to-generate-javadoc-in-eclipse  
 
 to make a collection of functions and draw them, use the function_GUI class 
@@ -16,4 +17,5 @@ to make a collection of functions and draw them, use the function_GUI class
 for this you will need to install GSON to your project package.
 
 here you will find instructions if you wish:
+
 https://medium.com/programmers-blockchain/importing-gson-into-eclipse-ec8cf678ad52  
